@@ -1,0 +1,12 @@
+{
+  "name": "react-dom",
+  "version": "0.0.0",
+  "description": "Empty shim for native builds",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./server": "./index.js",
+    "./*": "./index.js"
+  }
+}
